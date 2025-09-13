@@ -1,0 +1,18 @@
+h1{text-align: center;
+margin: auto;
+border: aqua;
+background-color: rgb(207, 227, 238);
+color: blueviolet;}
+
+body{background-color: rgb(245, 245, 245)}
+p{color: rgb(115, 3, 119)}
+.signature {
+  color: #111010; /* اللون الأساسي */
+  font-size: 18px;
+  cursor: pointer;
+  transition: color 0.3s ease; /* حركة سلسة */
+}
+
+.signature:hover {
+  color: #e20a0a; /* اللون عند تمرير الماوس */
+}
